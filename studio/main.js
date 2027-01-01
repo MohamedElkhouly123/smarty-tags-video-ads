@@ -1,4 +1,4 @@
-import * as T from 'three';import{RoomEnvironment}from'three/addons/environments/RoomEnvironment.js';import*as M from'./models.js';import{VIDEOS}from'./videos.js';
+import * as T from 'three';import{RoomEnvironment}from'three/addons/environments/RoomEnvironment.js';import*as M from'./models.js';import{VIDEOS as V1}from'./videos.js';import{VIDEOS2}from'./videos2.js';const VIDEOS={...V1,...VIDEOS2};
 await document.fonts.load('700 40px Alx','ا');await document.fonts.load('600 40px Vaz','ا');await document.fonts.load('700 40px Vaz','ا');await document.fonts.load('400 40px Vaz','ا');
 const id=new URLSearchParams(location.search).get('video'),$=s=>document.querySelector(s);
 const scripts=await(await fetch('scripts.json')).json(),timing=await(await fetch('timing.json')).json();

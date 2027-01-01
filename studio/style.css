@@ -41,3 +41,10 @@
 .sb{position:absolute;top:18px;left:44px;right:44px;display:flex;justify-content:space-between;align-items:center;direction:ltr;font:700 28px Vaz;z-index:5}.sb svg{width:78px}
 .hd{position:absolute;top:74px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:12px;font-size:31px;padding-bottom:14px;border-bottom:2px solid rgba(37,27,77,.09)}.hd img{width:30px}.dark .hd{border-color:rgba(255,255,255,.14)}.dark .hd img{filter:brightness(0) invert(1)}
 .hb{position:absolute;bottom:14px;left:50%;width:190px;height:8px;margin-left:-95px;border-radius:4px;background:currentColor;opacity:.35}
+/* films 07-16 */
+.row.ic .i{flex:none;width:66px;height:66px;border-radius:20px;background:#e6e6fb;display:grid;place-items:center;font-size:38px}.row.ic .i svg{width:42px;height:42px}
+.bx{height:270px;border-radius:32px;overflow:hidden;margin-top:20px}.bx svg{width:100%;height:100%;display:block}
+.hit{position:relative;width:290px;height:290px;border-radius:44px;border:9px solid #118A17;background:#fff;display:grid;place-items:center}
+.v{white-space:nowrap;border-radius:18px;padding:6px 16px;background:#e6e6fb}
+.cc{height:300px;border-radius:32px;background:linear-gradient(135deg,#6a5bd0,#3a2a86);position:relative;color:#fff;box-shadow:0 20px 44px rgba(0,0,0,.35)}.cc i{position:absolute;right:36px;top:60px;width:78px;height:58px;border-radius:14px;background:linear-gradient(135deg,#ffd98a,#d99a1c)}.cc b{position:absolute;left:36px;bottom:44px;direction:ltr;font:700 44px Vaz;letter-spacing:3px}
+.dg b{color:#251B4D}.dark .card .m{color:#4f4a66}.v{font-size:32px}.row .i svg{width:44px;height:44px;display:block}

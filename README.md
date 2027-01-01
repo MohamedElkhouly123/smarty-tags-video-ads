@@ -8,14 +8,26 @@ Finished reels (1080x1920, 30 fps, Egyptian Arabic): `videos/`
   - 04: face_tags, face_search
   - 05: vehicle_tags, shop_v2, calls
   - 06: sos
+  - 08: doc_tags
+  - 09: item_tags, item_finder
+  - 10: box_contents, smart_search
+  - 11: connected_tags, nfc_in_app
+  - 12: family_locator
+  - 13: family_locator, family_watch
+  - 14: lost_reward
+  - 15: shop_v2
+  - 16: face_tags
+  - 17: smart_search, item_tags
 
 ## Change or add a reel (`studio/`)
 
-1. Spoken lines in `scripts.json`: `say` is the caption, `read` is the same line with vowel marks for the voice. Headlines and scenes: `videos.js`.
+1. Spoken lines in `scripts.json`: `say` is the caption, `read` is the same line with vowel marks for the voice. Headlines and scenes: `videos.js` (01-06) and `videos2.js` (07-17).
 2. Record: `voice/env/Scripts/python voice.py <reel>` -> `voice/takes/<reel>_1.wav`. For another reading add a different number: `voice.py <reel> 2`. Takes about 10 minutes an ad and needs 2.5 GB of free memory.
    - Check every line was really spoken: the voice can skip words. Re-record only the bad lines with `voice.py <reel>:2-5` (first and last line, counted from 0); `build.sh` puts them in place.
 3. Preview sheet: `node render.mjs <reel> sheet` -> `out/sheet_<reel>.jpg`
 4. Whole film with sound: `bash build.sh <reel>` (or `bash build.sh <reel> <recording>`).
+
+5. Copy for the websites and apps (720p, played as a link): `bash web.sh <reel> <name>` -> `web/video-<name>.mp4`.
 
 ## Voice
 
